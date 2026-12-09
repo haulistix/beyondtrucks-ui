@@ -4,13 +4,6 @@
 
 ## Documentation
 
-- [Dark Mode](https://element-plus.org/en-US/guide/dark-mode)
-- [Design Disciplines](https://element-plus.org/en-US/guide/design)
-- [Installation](https://element-plus.org/en-US/guide/installation)
-- [Custom namespace](https://element-plus.org/en-US/guide/namespace)
-- [Navigation](https://element-plus.org/en-US/guide/nav)
-- [Quick Start](https://element-plus.org/en-US/guide/quickstart)
-- [Custom theme](https://element-plus.org/en-US/guide/theming)
 - [Affix](https://element-plus.org/en-US/component/affix)
 - [Alert](https://element-plus.org/en-US/component/alert)
 - [Anchor](https://element-plus.org/en-US/component/anchor)
@@ -20,6 +13,7 @@
 - [Badge](https://element-plus.org/en-US/component/badge)
 - [Border](https://element-plus.org/en-US/component/border)
 - [Breadcrumb](https://element-plus.org/en-US/component/breadcrumb)
+- [Button Select](https://element-plus.org/en-US/component/button-select)
 - [Button](https://element-plus.org/en-US/component/button)
 - [Calendar](https://element-plus.org/en-US/component/calendar)
 - [Card](https://element-plus.org/en-US/component/card)
